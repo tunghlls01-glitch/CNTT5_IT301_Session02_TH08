@@ -68,12 +68,8 @@ Kết quả     LZ3M9P0B (2 lần), LZ8K2Q1A (3 lần)
 | Dễ bảo trì | Chỗ dễ sai là bỏ qua mã đã đếm. | Chỗ dễ sai là quên xử lý nhóm cuối. |
 | Phù hợp lô 200.000 mã | Việc dò cả lô nhiều lần tăng nhanh khi số mã khác nhau tăng. | Sau khi sắp xếp, chỉ cần duyệt một lượt để đếm các nhóm. |
 
-Đo bằng Python 3.14.4 trên Windows x64. Tỉ lệ dùng số đo trước khi làm tròn.
-
 | n | Giải pháp 1 (ms) | Giải pháp 2 (ms) |
 |---|---|---|
 | 1.000 | 21,2 | 0,1 |
 | 2.000 | 91,7 (x4,3) | 0,2 (x2,5) |
 | 4.000 | 368,1 (x4,0) | 0,3 (x1,3) |
-
-Với lô 200.000 voucher, chọn giải pháp 2 vì thời gian tăng chậm hơn cách dò từng mã. Ba lần chạy với lô giả lập 200.000 voucher mất 0,036–0,042 giây mỗi lần, dưới giới hạn 2 giây.
